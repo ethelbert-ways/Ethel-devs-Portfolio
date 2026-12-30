@@ -1,82 +1,160 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Ethel-devs | Web Developer Portfolio</title>
-    <meta
-      name="description"
-      content="Ethel-devs is a web developer building responsive interfaces and reliable web applications with HTML, CSS, JavaScript and React, while growing into backend development."
-    />
-    <meta name="theme-color" content="#030817" />
-    <meta property="og:title" content="Ethel-devs | Web Developer Portfolio" />
-    <meta
-      property="og:description"
-      content="Fast, scalable and beautiful web experiences. Skills, projects and a way to get in touch."
-    />
-    <meta property="og:type" content="website" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
-    />
-    <style>
-      html, body { margin: 0; background: #030817; }
-    </style>
-    <noscript>
-      <style>
-        .reveal { opacity: 1 !important; transform: none !important; }
-        .enter { animation: none !important; opacity: 1 !important; }
-      </style>
-    </noscript>
-  <link rel="stylesheet" href="main.css" /></head>
-  <body>
-    <!-- This message is replaced by the real page as soon as React starts.
-         If you can read it, you opened this file directly instead of running the project. -->
-    <div id="root">
-      <div style="max-width:36rem;margin:0 auto;padding:3rem 1.25rem;font-family:system-ui,sans-serif;line-height:1.6;color:#a9b8d0">
-        <h1 style="margin:0 0 1rem;font-size:1.5rem;color:#f4f7ff">This file cannot be opened by double-clicking it</h1>
-        <p>
-          This is a React + Vite project, so the browser cannot run <code>index.html</code> on its own. The project has to be
-          started (<code>npm run dev</code>) or deployed first.
-        </p>
-        <p>The easiest way, with no installs, is described in <strong>README.md</strong> under &ldquo;Chromebook / no terminal&rdquo;.</p>
-      </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Mike Davies Ethelbert">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="The personal portfolio of Mike Davies Ethelbert — exploring engineering, research, entrepreneurship and technology-led ideas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mike Davies Ethelbert — Independent Innovator">
+  <meta property="og:description" content="Mike Davies Ethelbert — exploring ideas, investigating problems and engineering useful possibilities.">
+  <meta property="og:url" content="https://ethel-devs.vercel.app/">
+  <title>Mike Davies Ethelbert — Independent Innovator</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/portfolio.css">
+  <script defer src="/portfolio.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="wordmark" href="#top" aria-label="Go to homepage"><span class="wordmark-mark">I<span>.</span></span><span class="wordmark-label">PERSONAL PORTFOLIO</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Selected work</a>
+        <a href="#approach">Approach</a>
+        <a href="#journal">Journal</a>
+        <a class="nav-contact" href="#connect">Let's connect <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <noscript>This portfolio needs JavaScript to be turned on.</noscript>
-    <script>
-      /* If content.js has a typo (for example a missing comma), say so instead of showing a blank page. */
-      window.addEventListener('error', function (e) {
-        if (e.filename && /content\.js/.test(e.filename)) window.__contentError = e.message + ' (line ' + e.lineno + ')'
-      })
-    </script>
-    <script src="content.js"></script>
-    <script>
-      if (!window.PORTFOLIO) {
-        var box = document.getElementById('root')
-        box.textContent = ''
-        var wrap = document.createElement('div')
-        wrap.style.cssText = 'max-width:36rem;margin:0 auto;padding:3rem 1.25rem;font-family:system-ui,sans-serif;line-height:1.6;color:#a9b8d0'
-        var h = document.createElement('h1')
-        h.style.cssText = 'margin:0 0 1rem;font-size:1.5rem;color:#f4f7ff'
-        h.textContent = 'content.js has a mistake'
-        var p = document.createElement('p')
-        p.textContent =
-          'The page could not read content.js. The usual cause is a missing comma, quote or bracket near the last thing you edited. ' +
-          'Fix it (or paste the original file back) and refresh the page.'
-        wrap.appendChild(h)
-        wrap.appendChild(p)
-        if (window.__contentError) {
-          var d = document.createElement('p')
-          d.style.cssText = 'font-family:ui-monospace,monospace;font-size:.9rem;color:#fbbf24'
-          d.textContent = 'Browser says: ' + window.__contentError
-          wrap.appendChild(d)
-        }
-        box.appendChild(wrap)
-      }
-    </script>
-    <script defer src="main.js"></script>
-  </body>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MIKE DAVIES ETHELBERT · ENGINEERING · RESEARCH · ENTREPRENEURSHIP</p>
+        <h1 id="hero-title">I turn everyday observations into <em>ideas worth engineering.</em></h1>
+        <p class="hero-lede">I explore problems, question familiar systems and develop technology-led ideas with the potential to make things work better.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footnote"><span class="mono">CURRENTLY</span><span>Learning, researching and building in public.</span></div>
+      </div>
+      <div class="hero-art interactive-art" aria-label="Interactive idea field. Drag, swipe or move your pointer to explore the connected nodes." role="group">
+<div class="art-instruction"><span class="art-live-dot"></span> INTERACTIVE IDEA FIELD <span class="art-hint">DRAG TO EXPLORE</span></div><canvas id="idea-field" aria-label="Interactive constellation of connected ideas"></canvas>
+<div class="art-overlay art-overlay-top"><span>01 / OBSERVE</span><span>04 / ENGINEER</span></div><div class="art-core-label"><span>IDEA</span><i>↗</i><span>REALITY</span></div><div class="art-overlay art-overlay-bottom"><span>MOVE THROUGH THE CONNECTIONS</span><span class="art-coordinate">FIELD 001</span></div></div><div class="hero-bottom"><span>PORTFOLIO / 2026—</span><span>INDEPENDENT THINKING. PRACTICAL BUILDING.</span></div>
+    </section>
+
+    <section class="intro-band">
+      <div class="section-shell intro-grid">
+        <p class="eyebrow">THE BIG PICTURE</p>
+        <p class="intro-statement">I’m interested in the space where <span>curiosity becomes research,</span> research becomes a system, and a system becomes something people can use.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>Three disciplines.<br><em>One way of thinking.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead-paragraph">My interests sit at the intersection of engineering, research and entrepreneurship. I’m drawn to understanding how things work, noticing where they fall short and exploring how they could be made better.</p>
+          <p>I started with a simple ambition to build something meaningful. As I explored software development and product ideas, I realised I didn't want to approach problems from just one direction. I wanted to investigate them, engineer possible solutions and explore whether those solutions could become useful ventures.</p>
+          <p>That combination now shapes how I learn and work. I’m still developing my technical depth, testing ideas and gaining practical experience — and this portfolio is a place to document that process honestly.</p>
+          <a class="inline-link" href="#approach">How I approach problems <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="principle-card">
+          <span class="principle-mark">“</span>
+          <blockquote>Many meaningful ideas begin with noticing something that could work better.</blockquote>
+          <span class="principle-caption">A principle behind my explorations</span>
+          <div class="principle-lines"><i></i><i></i><i></i></div>
+        </aside>
+      </div>
+      <div class="discipline-grid">
+        <article class="discipline-card"><span class="discipline-number">01</span><h3>Engineering</h3><p>Learning to turn concepts into usable software, interfaces and systems.</p></article>
+        <article class="discipline-card"><span class="discipline-number">02</span><h3>Research</h3><p>Investigating problems, testing assumptions and understanding the context around an idea.</p></article>
+        <article class="discipline-card"><span class="discipline-number">03</span><h3>Entrepreneurship</h3><p>Exploring how useful solutions can become sustainable products and opportunities.</p></article>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-shell content-section">
+        <div class="section-heading work-heading">
+          <div><p class="eyebrow">02 / SELECTED WORK</p><h2>Ideas taking <em>shape.</em></h2></div>
+          <p class="heading-aside">A selection of projects, experiments and product concepts. Each is presented according to its actual stage of development.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual visual-cli project-art-cli"><span class="visual-label">LEARNING / SOFTWARE</span><div class="cli-scene"><div class="cli-side"><span class="cli-brand">CLI<span>•</span></span><i class="active"></i><i></i><i></i><i></i><small>LIBRARY</small></div><div class="cli-main"><div class="cli-topline"><span>COGNITIVE LEARNING INTERFACE</span><b>● LIVE CONCEPT</b></div><div class="cli-headline">Learn with<br><em>intention.</em></div><div class="cli-courses"><span class="course-tile course-one">01 <b>Explore</b><small>TOPIC LIBRARY</small></span><span class="course-tile course-two">02 <b>Practise</b><small>LEARNING PATH</small></span><span class="course-tile course-three">03 <b>Progress</b><small>YOUR MOMENTUM</small></span></div><div class="cli-footline"><span>OFFLINE READY</span><span>01—03 / YOUR LEARNING SPACE</span></div></div></div><span class="visual-index">01</span></div><div class="project-info"><div class="project-meta"><span>EDUCATION TECHNOLOGY</span><span class="status status-active">Concept & product development</span></div><h3>CLI — Cognitive Learning Interface</h3><p>An offline-accessible learning environment designed to reduce repetitive research effort and help students organise resources, learning activities and progress in one place.</p><div class="project-tags"><span>Learning systems</span><span>Offline access</span><span>Progress tracking</span></div><div class="project-links"><a href="https://cliedu.vercel.app/" target="_blank" rel="noreferrer">Explore project <span>↗</span></a><a href="https://github.com/ethelbert-ways/CLI-system" target="_blank" rel="noreferrer">Source repository <span>↗</span></a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-mind project-art-mind"><span class="visual-label">ASSESSMENT / PEOPLE</span><div class="mind-scene"><div class="mind-radar"><i class="radar-ring ring-a"></i><i class="radar-ring ring-b"></i><i class="radar-ring ring-c"></i><span class="radar-core">M</span><b class="radar-point point-a"></b><b class="radar-point point-b"></b><b class="radar-point point-c"></b><b class="radar-point point-d"></b></div><div class="mind-caption"><small>THE HUMAN POTENTIAL INDEX</small><strong>Beyond the<br><em>obvious.</em></strong><span>Purpose · Discipline · Perspective</span></div></div><span class="visual-index">02</span></div><div class="project-info"><div class="project-meta"><span>ASSESSMENT PLATFORM</span><span class="status status-progress">In development</span></div><h3>MindGate</h3><p>An evolving assessment platform that began as an exploration of how to recognise purpose, discipline and entrepreneurial thinking in people.</p><div class="project-tags"><span>Assessment</span><span>Talent discovery</span><span>Digital platform</span></div><span class="project-note">Currently being re-evaluated and developed. No public release yet.</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-guide project-art-guide"><span class="visual-label">PRODUCTIVITY / SOFTWARE</span><div class="guide-scene"><div class="guide-date"><small>YOUR SPACE / 001</small><strong>Make room<br>for progress.</strong></div><div class="guide-orbit"><div class="guide-orbit-ring"></div><div class="guide-orbit-core">G<span>✓</span></div><span class="guide-orbit-node node-one">TASKS</span><span class="guide-orbit-node node-two">GOALS</span><span class="guide-orbit-node node-three">MOMENTUM</span></div><div class="guide-bottom"><span>PLAN</span><span>DO</span><span>REFLECT</span></div></div><span class="visual-index">03</span></div><div class="project-info"><div class="project-meta"><span>PRODUCTIVITY APPLICATION</span><span class="status status-testing">Testing</span></div><h3>GuideCheck</h3><p>A personal productivity application built around tasks, goals, reminders and progress — designed to make everyday organisation easier to manage.</p><div class="project-tags"><span>Task management</span><span>Goals</span><span>Progress</span></div><div class="project-links"><a href="https://guidecheck-v1.vercel.app/" target="_blank" rel="noreferrer">Open test deployment <span>↗</span></a></div><span class="project-note">A testing deployment; features and experience are still being evaluated.</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-sumas project-art-sumas"><span class="visual-label">COMMERCE / PROTOTYPE</span><div class="sumas-scene"><div class="sumas-stamp">SJ</div><div class="sumas-copy"><small>A CAMPUS VAULT EXPERIMENT</small><strong>Local trust.<br><em>Real connection.</em></strong><span>OWNERS <b>↔</b> BROKERS <b>↔</b> BUYERS</span></div><div class="sumas-ring"></div><div class="sumas-seal">CAMPUS<br>NETWORK<br>001</div></div><span class="visual-index">04</span></div><div class="project-info"><div class="project-meta"><span>MARKETPLACE EXPERIMENT</span><span class="status status-prototype">Prototype</span></div><h3>SUMAS Jewels</h3><p>A prototype exploring Campus Vault: a campus-based brokerage marketplace connecting product and service owners with buyers through local commission-earning brokers.</p><div class="project-tags"><span>Marketplace model</span><span>Brokerage</span><span>Campus commerce</span></div><span class="project-note">SUMAS Jewels is an experiment around the wider Campus Vault concept, not a claim of a fully launched marketplace.</span></div>
+          </article>
+        </div>
+        <p class="work-footnote"><span class="footnote-star">✳</span> Project descriptions distinguish concepts, prototypes, development work and testing deployments. More detailed case studies will be added as each project matures.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="approach">
+      <div class="section-heading">
+        <p class="eyebrow">03 / APPROACH</p>
+        <h2>Innovation starts<br><em>with paying attention.</em></h2>
+      </div>
+      <div class="approach-intro"><p class="lead-paragraph">I don't think every useful idea has to begin in a brainstorming session. Sometimes it begins with a small inconvenience, a repeated frustration or a question about why something is done a certain way.</p><p>My approach is to stay observant, investigate the pattern and find out whether there's a real problem worth solving.</p></div>
+      <div class="process-grid">
+        <article><span>01</span><h3>Observe</h3><p>Pay attention to everyday experiences, systems and friction points.</p></article>
+        <article><span>02</span><h3>Question</h3><p>Ask why something works the way it does — and what could be improved.</p></article>
+        <article><span>03</span><h3>Explore</h3><p>Research the problem, test assumptions and consider possible approaches.</p></article>
+        <article><span>04</span><h3>Engineer</h3><p>Shape promising ideas into concepts, prototypes and practical solutions.</p></article>
+      </div>
+      <div class="observation-quote"><p>“An inconvenience noticed by one person may point to a problem shared by many. The opportunity is in recognising the pattern — then validating it.”</p><span>OBSERVATION → INVESTIGATION → POSSIBILITY</span></div>
+    </section>
+
+    <section class="journal-section" id="journal">
+      <div class="section-shell content-section">
+        <div class="section-heading journal-heading">
+          <div><p class="eyebrow">04 / OBSERVATIONS & EXPLORATIONS</p><h2>A space for <em>unfinished thinking.</em></h2></div>
+          <p class="heading-aside">Notes, hypotheses and lessons from exploring technology, business, science and the systems around us.</p>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-card"><span class="journal-category">PRODUCT THINKING</span><span class="journal-number">01</span><h3>Everyday friction as a starting point for product ideas</h3><p>Why small inconveniences can be useful signals — and why they still need research before becoming product opportunities.</p><span class="journal-state">A theme I’m exploring</span></article>
+          <article class="journal-card"><span class="journal-category">ENGINEERING NOTES</span><span class="journal-number">02</span><h3>Learning by building: connecting concepts to working systems</h3><p>Reflections on software development, architecture and the process of turning abstract ideas into practical experiments.</p><span class="journal-state">Notes in progress</span></article>
+          <article class="journal-card"><span class="journal-category">ENTREPRENEURSHIP</span><span class="journal-number">03</span><h3>Thinking beyond the first version of an idea</h3><p>How an initial observation can evolve through research, feedback and a clearer understanding of the people it might serve.</p><span class="journal-state">A theme I’m exploring</span></article>
+        </div>
+        <p class="journal-note">These are editorial themes, not published research papers. Individual articles and original hypotheses will be added as they are properly developed.</p>
+      </div>
+    </section>
+
+    <section class="connect-section" id="connect">
+      <div class="section-shell connect-inner">
+        <div><p class="eyebrow">05 / COLLABORATION & CONTACT</p><h2>Good ideas grow<br>through <em>good conversations.</em></h2><p class="connect-copy">I'm interested in connecting with thoughtful builders, researchers, entrepreneurs and people who have problems worth exploring. If something here resonates, let's start a conversation.</p></div>
+        <div class="connect-actions"><div class="contact-socials">
+<a class="contact-chip" href="https://github.com/ethelbert-ways" target="_blank" rel="noreferrer"><span class="contact-symbol">GH</span><span>GitHub</span><b>↗</b></a>
+<a class="contact-chip" href="https://x.com/CEOetheldevs" target="_blank" rel="noreferrer"><span class="contact-symbol">X</span><span>X / Twitter</span><b>↗</b></a>
+<a class="contact-chip" href="https://wa.me/2349012601193" target="_blank" rel="noreferrer"><span class="contact-symbol">WA</span><span>WhatsApp Business</span><b>↗</b></a></div>
+<div class="contact-direct"><a class="button button-light" href="tel:+2349012601193"><span class="contact-action-icon">☎</span> Call me <span>↗</span></a><a class="button button-outline-light" href="mailto:mikedavies0236@gmail.com"><span class="contact-action-icon">✉</span> Send an email <span>↗</span></a></div>
+<p class="contact-detail">Direct line · +234 901 260 1193<br>Gmail · mikedavies0236@gmail.com</p></div><div class="connect-bottom"><span>OPEN TO IDEAS · TECHNICAL CONVERSATIONS · COLLABORATION</span><span>BASED IN NIGERIA · CONNECTING GLOBALLY</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-main"><a class="wordmark footer-wordmark" href="#top"><span class="wordmark-mark">I<span>.</span></span><span class="wordmark-label">PERSONAL PORTFOLIO</span></a><p>Engineering, research and entrepreneurship — in progress.</p><a class="back-top" href="#top">Back to top ↑</a></div>
+    <div class="section-shell footer-bottom"><span>© <span id="year"></span> · Personal portfolio</span><span>Built around curiosity and the work ahead.</span></div>
+  </footer>
+</body>
 </html>
